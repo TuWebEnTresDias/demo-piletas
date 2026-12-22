@@ -110,7 +110,7 @@ body{background:#f6f4e9}.hip,.contact{background:#0b3e36}.eyebrow{color:#28665a}
 <div class="foot-bottom"><small>Vista previa de TuWebEn3Días. Marca, cobertura e imágenes ilustrativas.</small><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></div>
 </div></footer>
 <script>
-const tel=new URLSearchParams(location.search).get('t')||'';
+const tel=new URLSearchParams(typeof window.__DEMO_PARAMS__ === 'string' ? window.__DEMO_PARAMS__ : location.search).get('t')||'';
 const valid=/^\d{10,15}$/.test(tel)&&!/^0/.test(tel);
 if(valid){for(const id of ['hero-wa','footer-wa']){document.getElementById(id).href='https://wa.me/'+tel+'?text='+encodeURIComponent('Hola, quisiera consultar por el mantenimiento de mi pileta.');}}
 const f=document.querySelector('#form'),servicio=document.querySelector('#servicio'),zona=document.querySelector('#zona'),res=document.querySelector('#resultado'),wa=document.querySelector('#wa');
